@@ -1,4 +1,4 @@
-package com.example.vara_my_ai_tour_guide
+package com.vara.app
 
 import io.flutter.embedding.android.FlutterActivity
 
